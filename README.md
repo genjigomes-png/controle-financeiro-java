@@ -101,4 +101,5 @@ SALDO ATUAL: R\$ 2500,00
 ## 👤 Autor
 
 Desenvolvido por **[Gabriel Antonio Guerra Gomes]**  
-[![GitHub](https://github.com/genjigomes-png/controle-financeiro-java.git)
+[![GitHub](https://shields.io)](https://github.com/genjigomes-png)
+
